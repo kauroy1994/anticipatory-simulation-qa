@@ -1,0 +1,13 @@
+source,task,unit,n,groups,pca_native,jepa_native,pca_probe,jepa_probe,delta_pp,lo_pp,hi_pp
+true,Plancraft,Query,2816,95,24.47,23.12,24.43,23.26,-1.17,-2.40,0.11
+true,Plancraft,Future,704,95,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+true,Robotic arm,Query,1200,100,100.00,17.33,79.67,17.83,-61.83,-63.83,-59.83
+true,Robotic arm,Future,200,100,100.00,0.00,20.50,0.00,-20.50,-26.00,-15.50
+true,Tethered load,Query,800,100,100.00,31.00,100.00,38.12,-61.88,-64.50,-59.25
+true,Tethered load,Future,200,100,100.00,0.00,100.00,0.50,-99.50,-100.00,-98.50
+forecast,Plancraft,Query,2816,95,24.75,21.98,24.75,21.70,-3.05,-4.57,-1.46
+forecast,Plancraft,Future,704,95,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+forecast,Robotic arm,Query,1200,100,17.58,16.08,18.00,11.08,-6.92,-8.83,-5.00
+forecast,Robotic arm,Future,200,100,0.00,0.00,0.00,0.00,0.00,0.00,0.00
+forecast,Tethered load,Query,800,100,36.12,26.50,18.88,34.12,15.25,11.62,19.00
+forecast,Tethered load,Future,200,100,0.00,0.00,0.00,1.00,1.00,0.00,2.50
